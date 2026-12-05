@@ -1,0 +1,1796 @@
+/* =========================================
+   GLOBAL
+========================================= */
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  font-family:
+    "Noto Sans Bengali",
+    Arial,
+    sans-serif;
+
+  background: var(--color-background);
+  color: var(--color-text);
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+
+/* =========================================
+   APP WIDTH
+========================================= */
+
+#root {
+  width: 100%;
+}
+
+.home-page,
+.farm-page,
+.dashboard-page {
+  width: 100%;
+  max-width: 480px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding-bottom: 40px;
+}
+
+
+/* =========================================
+   HOME
+========================================= */
+
+.home-page {
+  background:
+    linear-gradient(
+      180deg,
+      var(--color-primary-light) 0%,
+      var(--color-background) 42%
+    );
+}
+
+.home-hero {
+  min-height: 520px;
+  padding: 65px 24px 40px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+}
+
+.home-icon {
+  width: 90px;
+  height: 90px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 50%;
+
+  background: var(--color-primary);
+
+  font-size: 46px;
+
+  box-shadow:
+    0 10px 30px rgba(27, 138, 58, 0.2);
+
+  margin-bottom: 22px;
+}
+
+.home-badge {
+  margin: 0 0 12px;
+
+  color: var(--color-primary-dark);
+
+  font-size: 12px;
+  font-weight: 800;
+
+  letter-spacing: 2px;
+}
+
+.home-hero h2 {
+  margin: 0;
+
+  color: #173d22;
+
+  font-size: 42px;
+  line-height: 1.12;
+}
+
+.home-description {
+  max-width: 360px;
+
+  margin: 22px auto 28px;
+
+  color: var(--color-muted);
+
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.primary-button,
+.main-cta {
+  width: 100%;
+
+  border: none;
+  border-radius: 18px;
+
+  padding: 18px 20px;
+
+  background: var(--color-primary);
+  color: white;
+
+  font-size: 20px;
+  font-weight: 800;
+
+  box-shadow:
+    0 8px 20px rgba(27, 138, 58, 0.2);
+}
+
+.primary-button:active,
+.main-cta:active {
+  transform: scale(0.98);
+}
+
+.home-features {
+  padding: 0 14px 30px;
+}
+
+.feature-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  padding: 16px;
+
+  margin-bottom: 12px;
+
+  background: white;
+
+  border: 2px solid var(--color-border);
+  border-radius: 18px;
+}
+
+.feature-card > span {
+  width: 52px;
+  height: 52px;
+
+  display: grid;
+  place-items: center;
+
+  flex: none;
+
+  border-radius: 15px;
+
+  background: var(--color-primary-light);
+
+  font-size: 28px;
+}
+
+.feature-card h3 {
+  margin: 0 0 4px;
+
+  font-size: 17px;
+}
+
+.feature-card p {
+  margin: 0;
+
+  color: var(--color-muted);
+
+  font-size: 14px;
+}
+
+
+/* =========================================
+   FARM SETUP
+========================================= */
+
+.farm-page {
+  padding-bottom: 45px;
+}
+
+.page-topbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 14px;
+
+  background: var(--color-primary);
+  color: white;
+}
+
+.page-topbar h1 {
+  margin: 0;
+
+  font-size: 20px;
+}
+
+.page-topbar p {
+  margin: 2px 0 0;
+
+  font-size: 13px;
+
+  opacity: 0.85;
+}
+
+.back-button {
+  width: 42px;
+  height: 42px;
+
+  flex: none;
+
+  border: 2px solid white;
+  border-radius: 50%;
+
+  background: transparent;
+  color: white;
+
+  font-size: 22px;
+}
+
+.page-title {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  padding: 24px 16px 12px;
+}
+
+.title-icon {
+  width: 48px;
+  height: 48px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 14px;
+
+  background: var(--color-primary-light);
+
+  font-size: 28px;
+}
+
+.page-title h2 {
+  margin: 0;
+
+  font-size: 25px;
+}
+
+.page-title p {
+  margin: 4px 0 0;
+
+  color: var(--color-muted);
+
+  font-size: 14px;
+}
+
+
+/* =========================================
+   SETUP CARDS
+========================================= */
+
+.setup-card {
+  margin: 14px 12px 0;
+  padding: 16px;
+
+  background: white;
+
+  border: 2px solid var(--color-border);
+  border-radius: 21px;
+}
+
+.step-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  margin-bottom: 15px;
+}
+
+.step-title > span {
+  width: 32px;
+  height: 32px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 50%;
+
+  background: var(--color-primary);
+  color: white;
+
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.step-title h3 {
+  margin: 0;
+
+  font-size: 21px;
+}
+
+.helper-text {
+  margin: -6px 0 15px;
+
+  color: var(--color-muted);
+
+  font-size: 14px;
+}
+
+
+/* =========================================
+   CROP OPTIONS
+========================================= */
+
+.crop-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 9px;
+}
+
+.crop-option {
+  min-height: 112px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 2px;
+
+  border: 3px solid var(--color-border);
+  border-radius: 17px;
+
+  background: white;
+}
+
+.crop-option > span {
+  font-size: 36px;
+}
+
+.crop-option strong {
+  font-size: 16px;
+}
+
+.crop-option small {
+  color: var(--color-muted);
+  font-size: 12px;
+}
+
+.crop-option.selected {
+  border-color: var(--color-primary);
+  background: var(--color-primary-light);
+}
+
+
+/* =========================================
+   INPUTS
+========================================= */
+
+label {
+  display: block;
+
+  margin-bottom: 7px;
+
+  color: #344936;
+
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.second-label {
+  margin-top: 16px;
+}
+
+.large-input {
+  width: 100%;
+
+  min-height: 52px;
+
+  padding: 12px 13px;
+
+  border: 2px solid var(--color-border);
+  border-radius: 13px;
+
+  outline: none;
+
+  background: #f9fcf8;
+  color: var(--color-text);
+
+  font-size: 16px;
+}
+
+.large-input:focus {
+  border-color: var(--color-primary);
+
+  box-shadow:
+    0 0 0 3px rgba(27, 138, 58, 0.12);
+}
+
+.large-input:disabled {
+  background: #eeeeee;
+  color: #999;
+
+  cursor: not-allowed;
+}
+
+.two-column {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  gap: 10px;
+}
+
+
+/* =========================================
+   FARMING CHOICES
+========================================= */
+
+.question {
+  margin: 18px 0 8px;
+
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.choice-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  gap: 9px;
+}
+
+.choice-button {
+  min-height: 88px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 5px;
+
+  border: 3px solid var(--color-border);
+  border-radius: 16px;
+
+  background: white;
+
+  font-size: 30px;
+}
+
+.choice-button span {
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.choice-button.selected {
+  border-color: var(--color-primary);
+  background: var(--color-primary-light);
+}
+
+
+/* =========================================
+   ERRORS
+========================================= */
+
+.error-message {
+  margin: 7px 0 0;
+
+  color: #b71c1c;
+
+  font-size: 13px;
+  font-weight: 700;
+}
+
+
+/* =========================================
+   CTA
+========================================= */
+
+.main-cta {
+  width: calc(100% - 24px);
+
+  margin: 22px 12px 0;
+}
+
+
+/* =========================================
+   DASHBOARD
+========================================= */
+
+.dashboard-page {
+  padding-bottom: 35px;
+}
+
+.dashboard-topbar {
+  position: sticky;
+  top: 0;
+
+  z-index: 20;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 10px 12px;
+
+  background: var(--color-primary);
+  color: white;
+}
+
+.dashboard-topbar h1 {
+  flex: 1;
+
+  margin: 0;
+
+  font-size: 20px;
+}
+
+.dashboard-back {
+  width: 38px;
+  height: 38px;
+
+  border: 2px solid white;
+  border-radius: 50%;
+
+  background: transparent;
+  color: white;
+
+  font-size: 20px;
+}
+
+.language-toggle {
+  display: flex;
+
+  overflow: hidden;
+
+  border: 2px solid white;
+  border-radius: 999px;
+}
+
+.language-toggle button {
+  padding: 5px 9px;
+
+  border: none;
+
+  background: transparent;
+  color: white;
+
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.language-toggle button.active {
+  background: white;
+  color: var(--color-primary-dark);
+}
+
+
+/* =========================================
+   DASHBOARD CARD
+========================================= */
+
+.dashboard-card {
+  margin: 14px 12px 0;
+  padding: 15px;
+
+  background: white;
+
+  border: 2px solid var(--color-border);
+  border-radius: 21px;
+}
+
+.crop-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.big-crop-icon {
+  font-size: 45px;
+}
+
+.crop-heading h2 {
+  margin: 0;
+
+  font-size: 25px;
+}
+
+.crop-heading p {
+  margin: 2px 0 0;
+
+  color: var(--color-muted);
+
+  font-size: 14px;
+}
+
+
+/* =========================================
+   GROWTH TRACK
+========================================= */
+
+.growth-track {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-top: 17px;
+}
+
+.growth-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  color: #8b988c;
+
+  opacity: 0.45;
+
+  font-size: 30px;
+}
+
+.growth-step small {
+  margin-top: 3px;
+
+  font-size: 11px;
+
+  font-weight: 800;
+
+  text-align: center;
+}
+
+.growth-step.done {
+  opacity: 0.75;
+}
+
+.growth-step.active {
+  opacity: 1;
+
+  transform: scale(1.12);
+}
+
+.growth-progress {
+  height: 12px;
+
+  margin: 5px 0 8px;
+
+  overflow: hidden;
+
+  border-radius: 999px;
+
+  background: var(--color-border);
+}
+
+.growth-progress div {
+  height: 100%;
+
+  border-radius: inherit;
+
+  background: var(--color-primary);
+}
+
+.growth-age {
+  margin: 0;
+
+  color: var(--color-muted);
+
+  font-size: 13px;
+}
+
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.section-heading h2 {
+  margin: 0 0 12px;
+
+  font-size: 21px;
+}
+
+
+/* =========================================
+   WEATHER
+========================================= */
+
+.weather-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 8px;
+}
+
+.weather-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  padding: 10px 4px;
+
+  border-radius: 15px;
+
+  background: var(--color-background);
+
+  text-align: center;
+}
+
+.weather-item > span {
+  font-size: 30px;
+}
+
+.weather-item strong {
+  margin-top: 4px;
+
+  font-size: 13px;
+}
+
+.weather-item small {
+  margin-top: 2px;
+
+  color: var(--color-muted);
+
+  font-size: 12px;
+}
+
+
+/* =========================================
+   DECISION CARD
+========================================= */
+
+.decision-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  margin: 14px 12px 0;
+  padding: 14px;
+
+  border-radius: 19px;
+}
+
+.decision-card.green {
+  background: var(--color-primary-light);
+  color: var(--color-primary-dark);
+}
+
+.decision-card.amber {
+  background: #fff0cc;
+  color: #804b00;
+}
+
+.decision-card.red {
+  background: #fde3e3;
+  color: #b71c1c;
+}
+
+.traffic-light {
+  display: flex;
+  flex-direction: column;
+
+  gap: 5px;
+
+  padding: 7px;
+
+  border-radius: 999px;
+
+  background: #222;
+}
+
+.traffic-light span {
+  width: 18px;
+  height: 18px;
+
+  border-radius: 50%;
+
+  background: #888;
+
+  opacity: 0.25;
+}
+
+.traffic-light span:nth-child(1) {
+  background: #e53935;
+}
+
+.traffic-light span:nth-child(2) {
+  background: #fdd835;
+}
+
+.traffic-light span:nth-child(3) {
+  background: #43a047;
+}
+
+.traffic-light span.on {
+  opacity: 1;
+}
+
+.decision-content {
+  flex: 1;
+}
+
+.decision-icon {
+  font-size: 34px;
+}
+
+.decision-content h2 {
+  margin: 2px 0 4px;
+
+  font-size: 22px;
+}
+
+.decision-content p {
+  margin: 0;
+
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+
+/* =========================================
+   INFORMATION
+========================================= */
+
+.information-box {
+  padding: 13px;
+
+  border-radius: 15px;
+
+  background: var(--color-primary-light);
+}
+
+.information-box h3 {
+  margin: 0 0 6px;
+
+  color: var(--color-primary-dark);
+
+  font-size: 19px;
+}
+
+.information-box p {
+  margin: 0;
+
+  color: #345638;
+
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+
+/* =========================================
+   MEDICINE
+========================================= */
+
+.medicine-type {
+  padding: 11px;
+
+  margin-bottom: 7px;
+
+  border-radius: 14px;
+
+  background: #fff0cc;
+
+  color: #804b00;
+
+  text-align: center;
+
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.medicine-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  margin-top: 8px;
+
+  padding: 10px 12px;
+
+  border-radius: 15px;
+
+  background: var(--color-background);
+}
+
+.medicine-icon {
+  width: 42px;
+  height: 52px;
+
+  display: grid;
+  place-items: center;
+
+  flex: none;
+
+  border-radius: 8px;
+
+  background: #2e7d32;
+
+  font-size: 22px;
+}
+
+.medicine-item strong {
+  font-size: 15px;
+}
+
+.medicine-price {
+  margin-left: auto;
+
+  padding: 4px 9px;
+
+  border: 2px solid var(--color-border);
+  border-radius: 10px;
+
+  background: white;
+
+  font-weight: 800;
+}
+
+
+/* =========================================
+   QUALITY
+========================================= */
+
+.quality {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.quality-circle {
+  width: 145px;
+  height: 145px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  border: 12px solid var(--color-primary);
+  border-radius: 50%;
+}
+
+.quality-circle strong {
+  font-size: 40px;
+  line-height: 1;
+}
+
+.quality-circle small {
+  color: var(--color-muted);
+  font-size: 13px;
+}
+
+.quality-stars {
+  margin-top: 10px;
+
+  font-size: 23px;
+}
+
+.quality-chips {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+
+  margin-top: 13px;
+}
+
+.quality-chips span {
+  padding: 6px 12px;
+
+  border-radius: 999px;
+
+  background: var(--color-background);
+
+  font-size: 18px;
+}
+
+
+/* =========================================
+   TIP
+========================================= */
+
+.tip-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  margin: 14px 12px 0;
+  padding: 14px;
+
+  border-radius: 17px;
+
+  background: var(--color-primary-light);
+
+  color: var(--color-primary-dark);
+}
+
+.tip-card > span {
+  font-size: 35px;
+}
+
+.tip-card strong {
+  font-size: 17px;
+}
+
+.tip-card p {
+  margin: 4px 0 0;
+
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+
+/* =========================================
+   HABITS
+========================================= */
+
+.habit-button {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  margin-top: 8px;
+
+  padding: 12px;
+
+  border: 3px solid var(--color-border);
+  border-radius: 17px;
+
+  background: white;
+
+  text-align: left;
+
+  font-size: 16px;
+}
+
+.habit-button > span {
+  font-size: 28px;
+}
+
+.habit-button.active {
+  border-color: var(--color-primary);
+
+  background: var(--color-primary-light);
+}
+
+.spray-warning {
+  width: 100%;
+
+  margin-top: 10px;
+  padding: 10px;
+
+  border: 2px solid #b71c1c;
+  border-radius: 999px;
+
+  background: transparent;
+
+  color: #b71c1c;
+
+  font-size: 14px;
+  font-weight: 800;
+}
+
+
+/* =========================================
+   TABLET / DESKTOP
+========================================= */
+
+@media (min-width: 700px) {
+
+  body {
+    padding: 20px 0;
+  }
+
+  .home-page,
+  .farm-page,
+  .dashboard-page {
+    min-height: calc(100vh - 40px);
+
+    border-radius: 20px;
+
+    box-shadow:
+      0 10px 40px rgba(0, 0, 0, 0.08);
+  }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 360px) {
+
+  .home-hero h2 {
+    font-size: 35px;
+  }
+
+  .crop-option > span {
+    font-size: 30px;
+  }
+
+  .crop-option strong {
+    font-size: 14px;
+  }
+
+  .choice-button {
+    font-size: 25px;
+  }
+
+  .choice-button span {
+    font-size: 12px;
+  }
+
+  .dashboard-topbar h1 {
+    font-size: 17px;
+  }
+
+  .language-toggle button {
+    padding: 5px 7px;
+    font-size: 11px;
+  }
+
+}
+
+/* =========================================
+   LANGUAGE TOGGLE
+========================================= */
+
+.home-page {
+  position: relative;
+}
+
+.home-language-wrapper {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 10;
+}
+
+.page-topbar-title {
+  flex: 1;
+}
+
+.page-topbar .language-toggle {
+  flex: none;
+}
+
+
+/* language button visible on screens */
+
+@media (max-width: 360px) {
+
+  .language-toggle button {
+    padding: 5px 7px;
+    font-size: 11px;
+  }
+
+}
+
+
+
+/* =========================================
+   UPDATED DASHBOARD - DEMO 1 & DEMO 2
+========================================= */
+
+/* Dashboard wrapper */
+
+.dashboard {
+  width: 100%;
+  max-width: 480px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding-bottom: 35px;
+  background: var(--color-background);
+}
+
+/* Header */
+
+.dashboard-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+
+  padding: 12px;
+
+  background: var(--color-primary);
+  color: white;
+}
+
+.dashboard-header h2 {
+  margin: 0;
+  font-size: 19px;
+}
+
+.dashboard-header .back-button {
+  width: auto;
+  height: 38px;
+  padding: 0 10px;
+  border: 2px solid white;
+  border-radius: 12px;
+  font-size: 13px;
+}
+
+.language-button {
+  padding: 8px 10px;
+  border: 2px solid white;
+  border-radius: 999px;
+  background: white;
+  color: var(--color-primary-dark);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+/* Demo navigation */
+
+.demo-navigation {
+  display: flex;
+  gap: 8px;
+  padding: 12px;
+  background: #e5f0e2;
+}
+
+.demo-navigation button {
+  flex: 1;
+  min-height: 43px;
+  padding: 8px;
+
+  border: 2px solid #c8d9c4;
+  border-radius: 12px;
+
+  background: white;
+  color: #345638;
+
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.demo-navigation button.active {
+  border-color: var(--color-primary);
+  background: var(--color-primary);
+  color: white;
+}
+
+/* Dashboard content */
+
+.dashboard-section {
+  padding-bottom: 20px;
+}
+
+.dashboard-card h3.section-heading {
+  margin: 0 0 14px;
+  color: #173d22;
+  font-size: 19px;
+  line-height: 1.4;
+}
+
+/* Crop status */
+
+.crop-status-card {
+  background: white;
+}
+
+.growth-stage-name {
+  margin: 16px 0 8px;
+  color: var(--color-primary-dark);
+  font-weight: 800;
+}
+
+.growth-steps {
+  display: flex;
+  justify-content: space-between;
+  gap: 4px;
+  margin: 10px 0;
+  color: var(--color-muted);
+  font-size: 10px;
+  font-weight: 700;
+}
+
+/* Weather */
+
+.weather-item > p {
+  margin: 3px 0;
+  color: var(--color-muted);
+  font-size: 12px;
+}
+
+.weather-item h3 {
+  margin: 5px 0;
+  color: #173d22;
+  font-size: 19px;
+}
+
+.weather-icon {
+  display: block;
+  margin: 5px 0;
+  font-size: 30px;
+}
+
+.sample-label {
+  margin: 12px 0 0;
+  color: #777;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* Risk indicator */
+
+.risk-indicator {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  padding: 12px;
+  border-radius: 14px;
+}
+
+.risk-indicator.green {
+  background: var(--color-primary-light);
+  color: var(--color-primary-dark);
+}
+
+.risk-indicator.amber {
+  background: #fff0cc;
+  color: #804b00;
+}
+
+.risk-indicator.red {
+  background: #fde3e3;
+  color: #b71c1c;
+}
+
+.risk-indicator h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.risk-light {
+  width: 18px;
+  height: 18px;
+  flex: none;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+/* Information boxes */
+
+.information-box {
+  margin-top: 10px;
+  padding: 14px;
+  border-radius: 15px;
+  background: var(--color-primary-light);
+  line-height: 1.6;
+}
+
+.information-box h4 {
+  margin: 0 0 7px;
+  color: var(--color-primary-dark);
+  font-size: 17px;
+}
+
+.information-box p {
+  margin: 5px 0;
+  color: #345638;
+  font-size: 14px;
+}
+
+/* Medicine list */
+
+.medicine-item {
+  margin-top: 10px;
+  padding: 13px;
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  background: var(--color-background);
+}
+
+.medicine-item h4 {
+  margin: 0 0 5px;
+  color: #173d22;
+  font-size: 16px;
+}
+
+.medicine-item p {
+  margin: 4px 0;
+  color: var(--color-muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.medicine-item small {
+  display: inline-block;
+  margin-top: 5px;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: #fff0cc;
+  color: #804b00;
+  font-weight: 700;
+}
+
+/* Spray introduction */
+
+.spray-intro {
+  background: var(--color-primary-light);
+}
+
+.spray-intro h2 {
+  margin: 0 0 8px;
+  color: var(--color-primary-dark);
+  font-size: 21px;
+}
+
+.spray-intro p {
+  margin: 0;
+  color: #345638;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Spray instructions */
+
+.dashboard-card > p,
+.dashboard-card li {
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.dashboard-card ul {
+  padding-left: 22px;
+}
+
+.dashboard-card li {
+  margin-bottom: 9px;
+}
+
+/* Score */
+
+.score-number {
+  margin: 8px 0;
+  color: var(--color-primary);
+  font-size: 35px;
+  text-align: center;
+}
+
+/* Habits */
+
+.habit-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 12px 0;
+  padding: 12px;
+  border: 2px solid var(--color-border);
+  border-radius: 13px;
+  background: #f9fcf8;
+  font-size: 14px;
+}
+
+.habit-item input {
+  width: 19px;
+  height: 19px;
+  accent-color: var(--color-primary);
+}
+
+/* Mobile */
+
+@media (max-width: 360px) {
+  .dashboard-header h2 {
+    font-size: 16px;
+  }
+
+  .demo-navigation button {
+    font-size: 11px;
+  }
+
+  .growth-steps {
+    font-size: 9px;
+  }
+
+  .dashboard-card h3.section-heading {
+    font-size: 17px;
+  }
+}
+
+/* =========================================
+   BUY PRODUCTS SCREEN
+========================================= */
+
+.shop-heading {
+  padding: 25px 18px 12px;
+  text-align: center;
+}
+
+.shop-heading > span {
+  font-size: 45px;
+}
+
+.shop-heading h2 {
+  margin: 8px 0;
+  color: #173d22;
+  font-size: 27px;
+}
+
+.shop-heading p {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.shop-crop-info {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px;
+  border-radius: 15px;
+  background: var(--color-background);
+}
+
+.shop-crop-info > span {
+  font-size: 42px;
+}
+
+.shop-crop-info strong {
+  font-size: 18px;
+  color: #173d22;
+}
+
+.shop-crop-info p {
+  margin: 3px 0;
+  color: var(--color-muted);
+  font-size: 13px;
+}
+
+.shop-crop-info small {
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.shop-subtitle {
+  margin: 0 0 12px;
+  color: var(--color-muted);
+  font-size: 13px;
+}
+
+.shop-product {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+  padding: 12px;
+  border: 2px solid var(--color-border);
+  border-radius: 16px;
+  background: #f9fcf8;
+}
+
+.shop-product.selected {
+  border-color: var(--color-primary);
+  background: #edfaef;
+}
+
+.shop-product-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  flex: none;
+  border-radius: 13px;
+  background: var(--color-primary-light);
+  font-size: 27px;
+}
+
+.shop-product-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.shop-product-details small {
+  color: var(--color-primary);
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.shop-product-details h4 {
+  margin: 3px 0;
+  color: #173d22;
+  font-size: 14px;
+}
+
+.shop-product-details p {
+  margin: 3px 0 7px;
+  color: var(--color-muted);
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.shop-price {
+  color: var(--color-primary-dark);
+  font-size: 16px;
+}
+
+.select-product-button {
+  flex: none;
+  padding: 8px 9px;
+  border: 2px solid var(--color-primary);
+  border-radius: 10px;
+  background: white;
+  color: var(--color-primary-dark);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.select-product-button.selected {
+  background: var(--color-primary);
+  color: white;
+}
+
+.order-summary {
+  border: 2px solid var(--color-primary);
+}
+
+.order-line {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--color-border);
+  color: #345638;
+  font-size: 13px;
+}
+
+.order-line strong {
+  white-space: nowrap;
+  color: #173d22;
+}
+
+.order-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 14px;
+  padding: 14px;
+  border-radius: 12px;
+  background: var(--color-primary-light);
+  color: var(--color-primary-dark);
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.order-total strong {
+  font-size: 22px;
+}
+
+.confirm-order-button {
+  width: 100%;
+  margin-top: 15px;
+  padding: 16px;
+  border: none;
+  border-radius: 14px;
+  background: var(--color-primary);
+  color: white;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.confirm-order-button:disabled {
+  background: #aab8aa;
+  cursor: not-allowed;
+}
+
+.order-success {
+  margin-top: 16px;
+  padding: 17px;
+  border: 2px solid var(--color-primary);
+  border-radius: 15px;
+  background: var(--color-primary-light);
+  text-align: center;
+}
+
+.order-success > span {
+  font-size: 38px;
+}
+
+.order-success h3 {
+  margin: 8px 0;
+  color: var(--color-primary-dark);
+  font-size: 20px;
+}
+
+.order-success p {
+  color: #345638;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.order-success strong {
+  display: block;
+  margin-top: 10px;
+  color: var(--color-primary-dark);
+}
+
+/* Smaller phones */
+
+@media (max-width: 360px) {
+  .shop-product {
+    gap: 7px;
+    padding: 9px;
+  }
+
+  .shop-product-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 23px;
+  }
+
+  .shop-product-details h4 {
+    font-size: 12px;
+  }
+
+  .select-product-button {
+    padding: 7px;
+    font-size: 10px;
+  }
+}
+
+/* =========================================
+   MEDICINE ASSISTANT
+========================================= */
+.medicine-page { padding-bottom: 36px; }
+.medicine-page-heading { display:flex; align-items:center; gap:12px; }
+.medicine-page-heading > span { font-size:36px; }
+.medicine-page-heading h2, .medicine-form-card h2, .medicine-warning-card h2 { margin:0 0 6px; font-size:18px; }
+.medicine-page-heading p, .medicine-muted { margin:0; color:var(--color-muted); font-size:13px; line-height:1.6; }
+.medicine-farm-summary { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:16px; }
+.medicine-farm-summary > div { background:var(--color-background); border-radius:12px; padding:11px; min-width:0; }
+.medicine-farm-summary small { display:block; color:var(--color-muted); margin-bottom:4px; }
+.medicine-farm-summary strong { overflow-wrap:anywhere; }
+.medicine-form-card { display:flex; flex-direction:column; gap:10px; }
+.medicine-label { display:block; margin-top:5px; font-weight:700; font-size:13px; }
+.medicine-input { width:100%; border:1.5px solid var(--color-border); border-radius:11px; padding:12px; background:white; color:var(--color-text); outline-color:var(--color-primary); }
+.medicine-choice-grid { display:grid; grid-template-columns:1fr; gap:8px; }
+.medicine-choice-grid button { border:1.5px solid var(--color-border); border-radius:11px; background:white; padding:11px; text-align:left; color:var(--color-text); }
+.medicine-choice-grid button.selected { border-color:var(--color-primary); background:var(--color-primary-light); font-weight:700; }
+.medicine-safe-note { margin:0; padding:11px; border-radius:10px; background:#e9f7ed; color:#185b2b; font-size:13px; line-height:1.6; }
+.medicine-warning { margin:0; color:#8a4b08; background:#fff3dc; padding:10px; border-radius:10px; font-size:13px; }
+.medicine-result { display:flex; gap:12px; align-items:flex-start; padding:14px; border:1.5px solid var(--color-primary); border-radius:13px; background:var(--color-primary-light); }
+.medicine-result > span { font-size:25px; }
+.medicine-result p { margin:7px 0 0; }
+.medicine-result small { display:block; margin-top:5px; color:var(--color-muted); }
+.medicine-warning-card { border-color:#edc47f; }
+.medicine-warning-card ul { padding-left:20px; margin:5px 0; }
+.medicine-warning-card li { margin:8px 0; font-size:13px; line-height:1.55; }
+.medicine-disclaimer { margin:8px 0 0; padding:11px; background:#fff3dc; border-radius:10px; color:#75420c; font-size:12px; line-height:1.6; }
+@media (max-width:380px) {
+  .dashboard-topbar { gap:5px; }
+  .dashboard-topbar h1 { font-size:15px; }
+}

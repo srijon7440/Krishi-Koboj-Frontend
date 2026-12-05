@@ -1,0 +1,51 @@
+/* Buyer-specific styling. Existing farmer screens retain their own styles. */
+.professional-home .home-buyer-button {
+  display:flex; align-items:center; justify-content:space-between; gap:12px;
+  width:100%; max-width:420px; min-height:58px; margin:10px auto 0;
+  padding:14px 18px; border:1.5px solid #24552f; border-radius:13px;
+  background:#f9fcf4; color:#24552f; font-size:18px; font-weight:700; text-align:left; cursor:pointer;
+}
+.buyer-page { min-height:100vh; padding-bottom:24px; }
+.buyer-page .dashboard-topbar h1 { font-size:clamp(15px,3.8vw,22px); }
+.buyer-hero { margin:14px 12px 0; padding:22px 18px; border-radius:18px; background:#244e30; color:#fff; }
+.buyer-kicker { font-size:11px; font-weight:700; letter-spacing:1px; color:#d9e9cf; }
+.buyer-hero h2 { font-size:25px; margin:8px 0; color:#fff; }
+.buyer-hero p { font-size:14px; line-height:1.6; margin:0; color:#eef5e9; }
+.buyer-stats { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:18px; }
+.buyer-stats div { background:#ffffff16; border:1px solid #ffffff35; padding:12px; border-radius:12px; }
+.buyer-stats strong,.buyer-stats span { display:block; }
+.buyer-stats strong { font-size:23px; }
+.buyer-stats span { font-size:12px; margin-top:4px; }
+.buyer-demo-note { margin:12px; padding:11px 13px; border:1px solid #e5d6ac; border-radius:12px; background:#fff8e7; color:#654c19; font-size:13px; line-height:1.55; }
+.buyer-filter-panel { margin:12px; padding:16px; background:var(--color-surface); border:1px solid var(--color-border); border-radius:16px; }
+.buyer-filter-grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+.buyer-filter-grid label { display:grid; gap:6px; min-width:0; font-size:13px; font-weight:700; color:#354d37; }
+.buyer-filter-grid input,.buyer-filter-grid select { width:100%; min-width:0; min-height:46px; padding:9px 10px; border:1px solid #bacdb5; border-radius:9px; background:#f8fbf6; color:var(--color-text); font-size:14px; }
+.buyer-search { grid-column:1/-1; }
+.buyer-reset { display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:8px 12px; margin-top:10px; border:1px solid #b4c8ae; border-radius:9px; background:#fff; color:#24552f; font-weight:700; cursor:pointer; }
+.buyer-results { margin:18px 12px 0; }
+.buyer-results-heading { display:flex; align-items:baseline; justify-content:space-between; gap:8px; flex-wrap:wrap; }
+.buyer-results-heading span { color:var(--color-muted); font-size:13px; }
+.buyer-listing-grid { display:grid; gap:12px; }
+.buyer-listing { min-width:0; border:1px solid var(--color-border); border-radius:16px; padding:15px; background:white; }
+.buyer-listing-top { display:flex; gap:12px; align-items:center; }
+.buyer-listing-top>div { min-width:0; }
+.buyer-crop-icon { flex:none; display:grid; place-items:center; width:62px; height:62px; border-radius:14px; background:#e8f2df; font-size:35px; }
+.buyer-source { color:var(--color-muted); font-size:11px; font-weight:600; }
+.buyer-listing h3 { margin:3px 0; font-size:20px; color:#23482d; }
+.buyer-listing-top p { margin:0; color:var(--color-muted); font-size:13px; overflow-wrap:anywhere; }
+.buyer-seller { display:flex; gap:9px; align-items:center; margin:14px 0; padding:11px; border-radius:10px; background:#f2f6ee; }
+.buyer-seller small,.buyer-seller strong { display:block; overflow-wrap:anywhere; }
+.buyer-seller small { font-size:11px; color:var(--color-muted); margin-bottom:3px; }
+.buyer-seller strong { font-size:14px; }
+.buyer-offer-facts { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:0; }
+.buyer-offer-facts dt { color:var(--color-muted); font-size:12px; margin-bottom:4px; }
+.buyer-offer-facts dd { margin:0; font-weight:700; font-size:17px; overflow-wrap:anywhere; }
+.buyer-offer-facts .buyer-price { color:#14692c; font-size:22px; }
+.buyer-date { grid-column:1/-1; border-top:1px solid var(--color-border); padding-top:10px; }
+.buyer-date dd { font-size:13px; }
+.buyer-empty { border:1px dashed var(--color-border); border-radius:14px; padding:18px; text-align:center; background:#fff; }
+.buyer-empty h3 { margin:0; }
+.buyer-empty p { color:var(--color-muted); font-size:14px; }
+@media(min-width:760px) { .professional-home .home-buyer-button { margin-left:0; } .dashboard-page.buyer-page { max-width:920px; } .buyer-listing-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .buyer-filter-grid { grid-template-columns:repeat(4,minmax(0,1fr)); } .buyer-search { grid-column:auto; } }
+@media(max-width:340px) { .buyer-filter-grid { grid-template-columns:1fr; } }

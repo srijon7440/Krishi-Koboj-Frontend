@@ -1,0 +1,14 @@
+/* Subtle crow over the field-themed hero. No animated layout shifts. */
+.home-hero {position:relative;overflow:hidden;isolation:isolate;}
+.home-hero> :not(.crow-decoration) {position:relative;z-index:1;}
+.crow-decoration {position:absolute;inset:0;pointer-events:none;z-index:0;}
+.crow-sky {position:absolute;top:18px;left:0;right:0;height:75px;overflow:hidden;}
+.crow-flight {position:absolute;top:5px;left:-100px;width:76px;opacity:.82;animation:crow-cross 17s linear infinite;}
+.crow-bird {display:block;width:100%;height:auto;}
+.crow-wing-near,.crow-wing-far {transform-box:fill-box;transform-origin:95% 85%;animation:crow-flap .56s ease-in-out infinite alternate;}
+.crow-wing-far {animation-delay:-.25s;}
+@keyframes crow-cross {0%{left:-90px;transform:translateY(18px) rotate(-5deg);}45%{transform:translateY(1px) rotate(2deg);}85%,100%{left:105%;transform:translateY(16px) rotate(-3deg);}}
+@keyframes crow-flap {from{transform:rotate(-20deg) scaleY(.65);}to{transform:rotate(27deg) scaleY(1.05);}}
+.crow-toggle {position:absolute;top:7px;right:8px;pointer-events:auto;z-index:3;width:44px;height:44px;border:1px solid #c6d5b6;border-radius:50%;background:#f7faefed;color:#31553c;font-weight:bold;}
+.crow-paused .crow-flight,.crow-paused .crow-wing-near,.crow-paused .crow-wing-far {animation-play-state:paused;}
+@media(prefers-reduced-motion:reduce){.crow-decoration{display:none;}}
